@@ -1,1 +1,1 @@
-const CONFIG={"mode": "sandbox", "token": "test_165ba933007357e0e87dc781676", "price": "pri_01ma5ct8hpaytpnd1cvr5b3e28"};
+// No checkout in the free release.
